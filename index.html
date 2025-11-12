@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>小鳥カフェ（再現）</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ヘッダー（ナビ） -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo">小鳥cafe</div>
+      <nav class="nav">
+        <a href="#about">お店について</a>
+        <a href="#birds">小鳥たち</a>
+        <a href="#menu">メニュー</a>
+        <a href="#info">店舗情報</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ヒーロー（PNGを背景にする） -->
+  <section class="hero">
+    <div class="hero-overlay">
+      <p class="hero-sub">小鳥cafe</p>
+      <h1 class="hero-title">可愛い小鳥たちを眺めながら<br>ゆったりしたひとときを</h1>
+    </div>
+  </section>
+
+  <!-- お店について -->
+  <section id="about" class="about container">
+    <h2 class="section-title">お店について</h2>
+    <div class="about-grid">
+      <div class="about-text">
+        <h3>癒しの空間</h3>
+        <p>当店は小鳥たちの姿を眺めながら、香り豊かなコーヒーと手作りのスイーツで、ゆったりとした時間を過ごしていただけるカフェです。</p>
+        <ul class="about-list">
+          <li>季節ごとの限定メニュー</li>
+          <li>小鳥の保護に配慮した運営</li>
+        </ul>
+      </div>
+      <div class="about-image">
+        <!-- PNGをそのまま使っても良いですが、ここは参考画像に置き換え可能 -->
+        <img src="figma-full.png" alt="カフェのイメージ（参考画像）">
+      </div>
+    </div>
+  </section>
+
+  <!-- 小鳥たち紹介（カード） -->
+  <section id="birds" class="birds container">
+    <h2 class="section-title">小鳥たちの紹介</h2>
+    <div class="cards">
+      <article class="card">
+        <img src="figma-full.png" alt="鳥1">
+        <h4>ローズコカトゥー</h4>
+        <p class="muted">愛らしい見た目が人気。</p>
+      </article>
+      <article class="card">
+        <img src="figma-full.png" alt="鳥2">
+        <h4>シロガシラ</h4>
+        <p class="muted">歌声が美しい小鳥。</p>
+      </article>
+      <article class="card">
+        <img src="figma-full.png" alt="鳥3">
+        <h4>セキセイインコ</h4>
+        <p class="muted">元気で人懐っこい。</p>
+      </article>
+      <article class="card">
+        <img src="figma-full.png" alt="鳥4">
+        <h4>文鳥</h4>
+        <p class="muted">落ち着いた性格で人気。</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- メニュー（2カラム） -->
+  <section id="menu" class="menu container">
+    <h2 class="section-title">メニュー</h2>
+    <div class="menu-grid">
+      <div class="menu-column">
+        <h3>ドリンク</h3>
+        <ul>
+          <li><span>ブレンドコーヒー</span><span class="price">¥500</span></li>
+          <li><span>カフェラテ</span><span class="price">¥550</span></li>
+          <li><span>アイスコーヒー</span><span class="price">¥450</span></li>
+        </ul>
+      </div>
+      <div class="menu-column">
+        <h3>フード</h3>
+        <ul>
+          <li><span>チーズケーキ</span><span class="price">¥600</span></li>
+          <li><span>スコーン（2個）</span><span class="price">¥400</span></li>
+          <li><span>本日のケーキ</span><span class="price">¥550</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 店舗情報カード -->
+  <section id="info" class="info container">
+    <h2 class="section-title">店舗情報</h2>
+    <div class="info-card">
+      <div class="info-column">
+        <h4>営業時間</h4>
+        <p>10:00 - 18:00（ラストオーダー 17:30）</p>
+        <h4>定休日</h4>
+        <p>火曜日</p>
+      </div>
+      <div class="info-column">
+        <h4>住所</h4>
+        <p>東京都新宿区〇〇1-2-3</p>
+        <h4>電話</h4>
+        <p>03-1234-5678</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- フッター -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2025 小鳥cafe. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>

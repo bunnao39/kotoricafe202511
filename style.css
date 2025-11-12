@@ -1,0 +1,177 @@
+/* ベース */
+:root{
+  --accent: #c76b4a;
+  --muted: #8d6b66;
+  --bg: #fff9f1;
+  --card: #fff;
+  --shadow: rgba(0,0,0,0.08);
+  --radius: 10px;
+  --container-width: 1100px;
+}
+* {box-sizing: border-box;}
+body{
+  margin:0;
+  font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", "Noto Sans JP", sans-serif;
+  background:var(--bg);
+  color:#3a2b25;
+  line-height:1.6;
+}
+
+/* コンテナ共通 */
+.container{
+  width:90%;
+  max-width:var(--container-width);
+  margin: 0 auto;
+}
+
+/* ヘッダー */
+.site-header{
+  background: rgba(255,255,255,0.95);
+  position: sticky;
+  top:0;
+  z-index:10;
+  box-shadow: 0 1px 0 rgba(0,0,0,0.05);
+}
+.header-inner{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:16px 0;
+}
+.logo{
+  font-weight:700;
+  color:var(--accent);
+}
+.nav a{
+  margin-left:18px;
+  text-decoration:none;
+  color:var(--muted);
+  font-size:14px;
+}
+
+/* ヒーロー：PNGを背景画像として使う */
+.hero{
+  height:380px;
+  background-image: url('figma-full.png');
+  background-size: cover;
+  background-position: center top;
+  position:relative;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+.hero-overlay{
+  text-align:center;
+  background: rgba(199,107,74,0.65); /* 半透明オーバーレイで文字を見やすくする */
+  padding:40px 24px;
+  border-radius: 8px;
+  color: #fff;
+}
+.hero-sub{
+  margin:0;
+  font-size:14px;
+  opacity:0.9;
+}
+.hero-title{
+  margin:8px 0 0 0;
+  font-size:28px;
+  line-height:1.4;
+  font-weight:600;
+}
+
+/* セクション見出し */
+.section-title{
+  color:var(--accent);
+  text-align:center;
+  margin-top:48px;
+  margin-bottom:24px;
+  font-weight:700;
+}
+
+/* About セクション */
+.about-grid{
+  display:flex;
+  gap:24px;
+  align-items:center;
+  margin-bottom:40px;
+}
+.about-text{flex:1;}
+.about-image{flex:1;}
+.about-image img{
+  width:100%;
+  border-radius:8px;
+  box-shadow: 0 6px 18px var(--shadow);
+}
+
+/* カード群（小鳥たちの紹介） */
+.cards{
+  display:grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap:20px;
+  margin-bottom:40px;
+}
+.card{
+  background:var(--card);
+  border-radius:var(--radius);
+  padding:14px;
+  box-shadow: 0 6px 18px var(--shadow);
+  text-align:left;
+}
+.card img{
+  width:100%;
+  height:140px;
+  object-fit:cover;
+  border-radius:8px;
+}
+.card h4{margin:10px 0 6px 0;}
+.muted{color:var(--muted); font-size:13px;}
+
+/* メニュー（2カラム） */
+.menu-grid{
+  display:flex;
+  gap:32px;
+  justify-content:space-between;
+  margin-bottom:40px;
+}
+.menu-column{flex:1; background:transparent;}
+.menu-column h3{margin-bottom:10px;}
+.menu-column ul{
+  list-style:none;
+  padding:0;
+  margin:0;
+}
+.menu-column li{
+  display:flex;
+  justify-content:space-between;
+  padding:10px 0;
+  border-bottom:1px dashed rgba(150,100,90,0.06);
+}
+.price{color:var(--accent);}
+
+/* 店舗情報カード */
+.info-card{
+  display:flex;
+  gap:24px;
+  background:var(--card);
+  padding:20px;
+  border-radius:10px;
+  box-shadow: 0 6px 18px var(--shadow);
+  margin-bottom:60px;
+}
+.info-column{flex:1;}
+
+/* フッター */
+.site-footer{
+  background:#5a2e1f;
+  color:#fff;
+  padding:28px 0;
+  text-align:center;
+}
+
+/* レスポンシブ（スマホ） */
+@media (max-width:800px){
+  .about-grid {flex-direction:column;}
+  .menu-grid {flex-direction:column;}
+  .hero{height:300px;}
+  .hero-title{font-size:20px;}
+}
